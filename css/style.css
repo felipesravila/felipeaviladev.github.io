@@ -306,7 +306,8 @@ section {
 .preview-card h3,
 .project-card h2,
 .info-card h3,
-.contact-info h2 {
+.contact-info h2,
+.section-heading h2 {
   color: white;
   margin-bottom: 0.7rem;
 }
@@ -478,4 +479,51 @@ footer {
     text-align: center;
     width: 100%;
   }
+}
+/* =========================
+   Professional Portfolio Updates
+========================= */
+.section-heading {
+  margin-bottom: 1.5rem;
+}
+
+.section-heading h2 {
+  max-width: 760px;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  line-height: 1.15;
+}
+
+.project-details {
+  color: var(--text-soft);
+  margin: 0 0 1.1rem 1.2rem;
+}
+
+.project-details li {
+  margin-bottom: 0.45rem;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.1rem;
+}
+
+.contact-info a {
+  color: var(--accent);
+}
+
+.muted,
+.note {
+  color: var(--text-soft);
+}
+
+.note {
+  margin-top: 1.2rem;
+  font-size: 0.95rem;
+}
+
+.btn[aria-disabled="true"] {
+  opacity: 0.65;
+  pointer-events: none;
 }

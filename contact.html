@@ -4,15 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact | Felipe Avila</title>
+  <meta name="description" content="Contact Felipe Avila for front-end development opportunities, projects, and professional connections.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 
 <header class="site-header">
   <nav class="navbar" aria-label="Main navigation">
     <a href="index.html" class="logo">Felipe Avila</a>
 
-    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="Open navigation menu">
       ☰
     </button>
 
@@ -25,31 +27,31 @@
   </nav>
 </header>
 
-<main>
+<main id="main-content">
   <section class="page-header">
-    <h1>Contact Me</h1>
+    <p class="small-title">Contact</p>
+    <h1>Let’s Connect</h1>
     <p>Interested in my work? Send me a message or connect with me online.</p>
   </section>
 
   <section class="contact-section">
     <div class="contact-info">
       <h2>Contact Information</h2>
-      <p><strong>Email: <a href="mailto:felipesravila@gmail.com" class="btn primary">felipesravila@gmail.com</a></strong></p>
-      <p><strong>LinkedIn: <a href="https://www.linkedin.com/in/felipe-avila-904462208/" class="btn primary" target="blanket"> 
-		  Felipe Avila</a></strong> </p>
-      <!-- <p><strong>GitHub:</strong> your GitHub link here</p> -->
+      <p><strong>Email:</strong> <a href="mailto:felipesravila@gmail.com">felipesravila@gmail.com</a></p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/felipe-avila-904462208/" target="_blank" rel="noopener noreferrer">Felipe Avila</a></p>
+      <p><strong>GitHub:</strong> <span class="muted">Add your GitHub profile link here</span></p>
+      <p class="note">The form opens your email app with the message already prepared.</p>
     </div>
-	
 
     <form class="contact-form" id="contactForm">
       <label for="name">Name</label>
-      <input type="text" id="name" placeholder="Your name">
+      <input type="text" id="name" name="name" placeholder="Your name" required>
 
       <label for="email">Email</label>
-      <input type="email" id="email" placeholder="Your email">
+      <input type="email" id="email" name="email" placeholder="Your email" required>
 
       <label for="message">Message</label>
-      <textarea id="message" rows="6" placeholder="Write your message"></textarea>
+      <textarea id="message" name="message" rows="6" placeholder="Write your message" required></textarea>
 
       <button type="submit" class="btn primary">Send Message</button>
     </form>

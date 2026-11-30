@@ -4,16 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projects | Felipe Avila</title>
+  <meta name="description" content="Selected front-end projects by Felipe Avila using HTML, CSS, JavaScript, WordPress, and PHP basics.">
   <link rel="stylesheet" href="css/style.css">
-  <!-- <link rel="java" href="js/js.js"> -->
 </head>
 <body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 
 <header class="site-header">
   <nav class="navbar" aria-label="Main navigation">
     <a href="index.html" class="logo">Felipe Avila</a>
 
-    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="Open navigation menu">
       ☰
     </button>
 
@@ -26,54 +27,76 @@
   </nav>
 </header>
 
-<main>
+<main id="main-content">
   <section class="page-header">
+    <p class="small-title">Selected Work</p>
     <h1>My Projects</h1>
-    <p>Here are three websites I created using web development skills.</p>
+    <p>These projects show my progress with layout, responsive design, JavaScript interaction, WordPress, and PHP basics.</p>
   </section>
 
   <section class="projects-grid">
 
     <article class="project-card">
-      <img src="images/lotr.png" alt="Screenshot of project one">
+      <img src="images/lotr.png" alt="Screenshot of The Lord of the Rings lore website">
       <div class="project-content">
-        <h2>Project One</h2>
+        <h2>The Lord of the Rings Lore Website</h2>
         <p>
-          A personal website created with HTML, CSS, and JavaScript.
-          This project shows my ability to organize content and design clean layouts.
+          A responsive content website focused on organizing research, images, and navigation in a clean structure.
+          This project helped me practice semantic HTML, external CSS, responsive layouts, and JavaScript behavior.
         </p>
+        <ul class="project-details">
+          <li>Built multi-page navigation for research, references, canvas demo, mini-game, and code reuse sections.</li>
+          <li>Used responsive layout techniques to keep content readable on different screen sizes.</li>
+          <li>Focused on clear visual hierarchy, image placement, and project organization.</li>
+        </ul>
         <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
-        <a href="https://thelorelotr.great-site.net/" class="btn primary" target="_blank">View Website</a>
+        <div class="project-links">
+          <a href="https://felipesravila.github.io/thelorelotr.github.io/" class="btn primary" target="_blank" rel="noopener noreferrer">View Website</a>
+          <a href="#" class="btn secondary" aria-disabled="true">GitHub Coming Soon</a>
+        </div>
       </div>
     </article>
 
-	  
-	  
-	  
     <article class="project-card">
-      <img src="images/fslore.png" alt="Screenshot of project two">
+      <img src="images/serednicki gallery.png" alt="Screenshot of Serednickis Gallery photography portfolio">
       <div class="project-content">
-        <h2>Project Two</h2>
+        <h2>Serednickis Gallery</h2>
         <p>
-          A project that demonstrates my understanding of layout, styling,
-          responsive design.
+          A WordPress photography portfolio concept created to present a photographer’s work with a clean visual style,
+          simple navigation, and client-focused content.
         </p>
-        <p><strong>Technologies:</strong> HTML, CSS, JavaScript, PHP</p>
-        <a href="https://fromsoftlore.great-site.net/" class="btn primary" target="_blank">View Website</a>
+        <ul class="project-details">
+          <li>Planned portfolio, contact, and photography content sections for a real client-style website.</li>
+          <li>Used WordPress structure with custom styling decisions and image-focused layouts.</li>
+          <li>Practiced organizing content for visitors who want to view work and contact the photographer quickly.</li>
+        </ul>
+        <p><strong>Technologies:</strong> WordPress, CSS, HTML</p>
+        <div class="project-links">
+          <a href="#" class="btn secondary" aria-disabled="true">Live Link Coming Soon</a>
+        </div>
       </div>
     </article>
-	  
-	  	<!-- <article class="project-card"> 
-      <img src="images/serednicki gallery.png" alt="Screenshot of project two">
+
+    <article class="project-card">
+      <img src="images/fslore.png" alt="Screenshot of FromSoftware Lore website">
       <div class="project-content">
-        <h2>Project Two</h2>
+        <h2>FromSoftware Lore Website</h2>
         <p>
-          A web project using WordPress serving as a photography portfolio for a client 
+          A dark-themed lore website inspired by FromSoftware games. This project demonstrates layout control,
+          visual design consistency, navigation, and front-end presentation for a specific audience.
         </p>
-        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
-        <a href="http://serednickisgallery.local/" class="btn primary" target="_blank">View Website</a>
+        <ul class="project-details">
+          <li>Created a strong visual theme using color, spacing, typography, and large image sections.</li>
+          <li>Organized multiple content areas for different games and lore topics.</li>
+          <li>Practiced responsive design and styling for a dramatic portfolio-style project.</li>
+        </ul>
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript, PHP Basics</p>
+        <div class="project-links">
+          <a href="https://fromsoftlore.github.io" class="btn primary" target="_blank" rel="noopener noreferrer">View Website</a>
+          <a href="#" class="btn secondary" aria-disabled="true">GitHub Coming Soon</a>
+        </div>
       </div>
-    </article> --> 
+    </article>
 
   </section>
 </main>
