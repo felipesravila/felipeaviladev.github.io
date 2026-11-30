@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Felipe Avila</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar" aria-label="Main navigation">
+    <a href="index.html" class="logo">Felipe Avila</a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">
+      ☰
+    </button>
+
+    <ul class="nav-list" id="navList">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="page-header">
+    <h1>Contact Me</h1>
+    <p>Interested in my work? Send me a message or connect with me online.</p>
+  </section>
+
+  <section class="contact-section">
+    <div class="contact-info">
+      <h2>Contact Information</h2>
+      <p><strong>Email: <a href="mailto:felipesravila@gmail.com" class="btn primary">felipesravila@gmail.com</a></strong></p>
+      <p><strong>LinkedIn: <a href="https://www.linkedin.com/in/felipe-avila-904462208/" class="btn primary" target="blanket"> 
+		  Felipe Avila</a></strong> </p>
+      <!-- <p><strong>GitHub:</strong> your GitHub link here</p> -->
+    </div>
+	
+
+    <form class="contact-form" id="contactForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Your name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Your email">
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="6" placeholder="Write your message"></textarea>
+
+      <button type="submit" class="btn primary">Send Message</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 Felipe Avila. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
