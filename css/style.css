@@ -245,9 +245,14 @@ section {
 }
 
 .secondary {
-  color: var(--accent);
-  border: 1px solid var(--accent);
-  background: transparent;
+    color: #ffffff;
+    border: 1px solid #708096;
+    background: transparent;
+}
+
+.secondary:hover {
+    background: #24292e;
+    border-color: #ffffff;
 }
 
 /* =========================
