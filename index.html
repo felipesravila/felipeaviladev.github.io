@@ -1,5 +1,3 @@
-HTML
-now
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,25 +9,24 @@ now
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to main content</a>
- 
+ 
 <header class="site-header">
   <nav class="navbar" aria-label="Main navigation">
     <a href="index.html" class="logo">Felipe Avila</a>
- 
+ 
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="Open navigation menu">
       ☰
     </button>
- 
+ 
     <ul class="nav-list" id="navList">
       <li><a href="index.html" aria-current="page">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="projects.html">Projects</a></li>
       <li><a href="contact.html">Contact</a></li>
-      <li><a href="Felipe_Avila_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
     </ul>
   </nav>
 </header>
- 
+ 
 <main id="main-content">
   <section class="hero">
     <div class="hero-text">
@@ -40,31 +37,31 @@ now
         I create clean, accessible, and user-friendly websites using HTML, CSS,
         JavaScript, responsive design, and modern front-end practices.
       </p>
- 
+ 
       <div class="hero-buttons">
         <a href="projects.html" class="btn primary">View Projects</a>
-        <a href="Felipe_Avila_Resume_Public.pdf" class="btn secondary" target="_blank" rel="noopener noreferrer">View Resume (PDF)</a>
+        <a href="Felipe_Avila_Resume.pdf" class="btn secondary" target="_blank" rel="noopener noreferrer">View Resume (PDF)</a>
       </div>
     </div>
   </section>
- 
+ 
   <section class="preview-section">
     <div class="section-heading">
       <p class="small-title">What I Do</p>
       <h2>Front-end skills with practical project experience.</h2>
     </div>
- 
+ 
     <div class="preview-grid">
       <div class="preview-card">
         <h3>Semantic Front-End Development</h3>
         <p>I build structured pages with HTML5, accessible markup, and organized content hierarchy.</p>
       </div>
- 
+ 
       <div class="preview-card">
         <h3>Modern CSS Layouts</h3>
         <p>I use Flexbox, Grid, responsive breakpoints, and reusable styling to create layouts that work across screens.</p>
       </div>
- 
+ 
       <div class="preview-card">
         <h3>JavaScript Interaction</h3>
         <p>I add interactive features such as responsive menus, form behavior, dynamic content, and DOM manipulation.</p>
@@ -72,121 +69,12 @@ now
     </div>
   </section>
 </main>
- 
+ 
 <footer>
   <p>&copy; 2026 Felipe Avila. All rights reserved.</p>
 </footer>
- 
+ 
 <script src="js/script.js"></script>
 </body>
 </html>
- 
-
-https://felipesravila.github.io/felipeaviladev.github.io/index.html
-Do you have access to this site and all the content in here? What do you think could be improved?
-
-28m ago
-
-Vou abrir o site, passar por todas as páginas e listar melhorias por prioridade.
-
-28m ago
-
-Yes, I read the whole site: all 4 pages, the CSS, the JS, and the project images. I read the source code from your public GitHub repo, so I didn't look at it rendered in a browser. It's clean and has good accessibility basics (skip link, aria labels, semantic HTML). The biggest problem is that the site undersells you compared to your new resume. A recruiter who opens both will notice.
-
-Fix first (most visible)
-
-Contact page shows the placeholder "Add your GitHub profile link here." Put github.com/felipesravila there, and add it to the header or footer too.
-FromSoftware Lore is described as "HTML, CSS, JavaScript, PHP Basics." On your resume it's React + Vite, RAWG API, Groq LLM via Vercel serverless, and 15 tests. It's your strongest project, so put it first and use the resume's description.
-"GitHub Coming Soon" buttons. Your resume links to these repos, so link them here too.
-Skills say "React Basics" and "PHP Basics." Make them match the resume (React, Vite, PHP/MySQL, REST APIs, testing).
-Add a "Resume (PDF)" button in the hero and nav.
-
-Content
-6. Add the Student Management System (PHP/MySQL/PDO), even without a live demo.
-7. Your 3 years of C#/Unity at Engrave Studios isn't mentioned anywhere. One short "Background" block on About would set you apart.
-8. In the hero, say where you are and when you're available: "Based in the DC/Maryland area, available for full-time roles starting 2027." Also use the degree's real name (Digital Media and Web Technologies) in place of "Web Development."
-9. The hero copy is generic. One line about what you actually built (React + APIs + AI) is better than "clean, accessible, and user-friendly."
-
-Technical polish
-10. The URL is awkward (/felipeaviladev.github.io/index.html). If you rename the repo to felipesravila.github.io, the site moves to felipesravila.github.io.
-11. The screenshots are 0.5 to 1.5 MB PNGs. Convert them to WebP, add loading="lazy" and width/height, and rename serednicki gallery.png so the file name has no space.
-12. Add a favicon and Open Graph tags so the link shows a nice preview on LinkedIn.
-13. Add prefers-reduced-motion for the scroll animation. The mailto form also adds little, so either use Formspree or just keep the email link.
-
-I can make all of these changes and open a pull request for you to review. To do that I need access to the repo. Want me to go ahead?
-
-27m ago
-Felipe_Avila_Resume
-File
-
-do that version with is and tell me if I need to add the resume pdf in the github and give me a new code and where I should put it. I'1m think about substituing it with the contact button near View projects.
-
-<!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Felipe Avila | Junior Front-End Developer</title> <meta name="description" content="Portfolio of Felipe Avila, a Junior Front-End Developer focused on responsive websites, JavaScript, and user-friendly interfaces."> <link rel="stylesheet" href="css/style.css"> </head> <body> <a href="#main-content" class="skip-link">Skip to main content</a> <header class="site-header"> <nav class="navbar" aria-label="Main navigation"> <a href="index.html" class="logo">Felipe Avila</a>
-<button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="Open navigation menu">
-  ☰
-</button>
-
-<ul class="nav-list" id="navList">
-  <li><a href="index.html" aria-current="page">Home</a></li>
-  <li><a href="about.html">About</a></li>
-  <li><a href="projects.html">Projects</a></li>
-  <li><a href="contact.html">Contact</a></li>
-</ul>
-</nav> </header> <main id="main-content"> <section class="hero"> <div class="hero-text"> <p class="small-title">Junior Front-End Developer</p> <h1>Building responsive and interactive web experiences.</h1> <h2>Hi, I’m Felipe Avila.</h2> <p> I create clean, accessible, and user-friendly websites using HTML, CSS, JavaScript, responsive design, and modern front-end practices. </p>
-  <div class="hero-buttons">
-    <a href="projects.html" class="btn primary">View Projects</a>
-    <a href="contact.html" class="btn secondary">Contact Me</a>
-  </div>
-</div>
-</section> <section class="preview-section"> <div class="section-heading"> <p class="small-title">What I Do</p> <h2>Front-end skills with practical project experience.</h2> </div>
-<div class="preview-grid">
-  <div class="preview-card">
-    <h3>Semantic Front-End Development</h3>
-    <p>I build structured pages with HTML5, accessible markup, and organized content hierarchy.</p>
-  </div>
-
-  <div class="preview-card">
-    <h3>Modern CSS Layouts</h3>
-    <p>I use Flexbox, Grid, responsive breakpoints, and reusable styling to create layouts that work across screens.</p>
-  </div>
-
-  <div class="preview-card">
-    <h3>JavaScript Interaction</h3>
-    <p>I add interactive features such as responsive menus, form behavior, dynamic content, and DOM manipulation.</p>
-  </div>
-</div>
-</section> </main> <footer> <p>&copy; 2026 Felipe Avila. All rights reserved.</p> </footer> <script src="js/script.js"></script> </body> </html>
-1m ago
-
-Make a public resume PDF without the phone number
-
-Write the updated index.html with a resume button
-
-Send the files and where to put them
-
-Both files are ready. The public resume is the same as your current one, but without the phone number. Your email, city, and links are still there, and it's still one page.
-
-Yes, the PDF needs to go in the GitHub repo. Put it in the root folder, next to index.html, with this exact name: Felipe_Avila_Resume.pdf. Then replace your index.html with the new one. Upload both, commit, and GitHub Pages will update in a minute or two.
-
-What changed in index.html (only 2 lines):
-
-In the hero, the "Contact Me" button is now "View Resume (PDF)", which opens the PDF in a new tab.
-I added "Resume" to the menu.
-
-About swapping out Contact Me: I think that's a good call. Recruiters look for the resume first, and Contact is still one click away in the menu. If you want the Resume link in the menu on every page, paste this line under the Contact link in about.html, projects.html, and contact.html too:
-
-<li><a href="Felipe_Avila_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
-
-When you update your resume later, upload the new PDF with the same name and the button keeps working.
-
-pdf
-
-Felipe_Avila_Resume.pdf
-
-html
-
-index.html
-
-now
-
-
+ 
